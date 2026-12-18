@@ -1,6 +1,6 @@
 # Prévision de la volatilité financière par Machine Learning
 
-Projet de fin d'études (Licence Mathématiques et Informatique, FST d'Al Hoceima, 2025).
+Projet de fin d'études (Licence Mathématiques et Informatique, FST d'Al Hoceima, 2025-2026).
 
 Le projet prévoit la volatilité de deux actifs (TSLA et SPY) avec des modèles de Machine Learning, puis utilise ces prévisions pour répartir un portefeuille entre les actifs.
 
@@ -21,12 +21,6 @@ Le projet prévoit la volatilité de deux actifs (TSLA et SPY) avec des modèles
 
 Les autres graphiques (régression linéaire, Ridge, Random Forest) sont dans le dépôt.
 
-## Lancer le projet
-
-```bash
-pip install pandas numpy scikit-learn matplotlib yfinance jupyter
-jupyter notebook projet_pfe_V2.ipynb
-```
 
 ## Technologies
 
